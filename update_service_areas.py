@@ -9,7 +9,7 @@ Also pings Google Search Console sitemap endpoint to resubmit
 import os, glob, subprocess, json
 from datetime import datetime
 
-GITHUB_TOKEN = os.environ.get('GITHUB_TOKEN', 'REMOVED_TOKEN')
+GITHUB_TOKEN = os.environ.get('GITHUB_TOKEN')
 BASE_DIR = "/opt/render/project/src"
 
 BRANDS = {
